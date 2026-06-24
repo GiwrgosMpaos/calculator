@@ -12,10 +12,10 @@
 <body>
     <div id="calc">
         <h1>Live Calculator</h1>
-        <div class="calculator-box">
+        <div class="calculator-box" role="application" aria-label="Calculator">
             <div class="top-lines">
-                <input type="text" class="history-line" readonly>
-                <input type="text" value="0" class="input-line" readonly/>
+                <input type="text" class="history-line" aria-label="Calculation history" readonly>
+                <input type="text" value="0" class="input-line" aria-label="Current value" aria-live="polite" readonly/>
             </div>
             <div class="calc-buttons">
                 <div class="line line-1">
