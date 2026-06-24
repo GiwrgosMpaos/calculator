@@ -3,7 +3,7 @@
 A sleek, fully functional, and responsive web calculator built from scratch using clean frontend architecture. This project demonstrates responsive user interface design combined with custom algorithmic event-handling logic in vanilla JavaScript.
 
 ## 🌐 Live Demo
-Check out the live application here: 
+Check out the live application here: [calculator.dgmastudios.com](https://calculator.dgmastudios.com)
 
 ## 🛠️ Tech Stack
 * **Structure:** Semantic HTML5
