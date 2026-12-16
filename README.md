@@ -1,17 +1,52 @@
-# Vanilla JavaScript Calculator
+# 🧮 Vanilla JavaScript Calculator
 
-A sleek, fully functional, and responsive web calculator built from scratch using clean frontend architecture. This project demonstrates responsive user interface design combined with custom algorithmic event-handling logic in vanilla JavaScript.
+A responsive web calculator built from scratch with HTML, CSS and plain
+JavaScript. No frameworks or libraries. It handles chained operations,
+decimals and the edge cases that usually break simple calculators.
 
-## 🌐 Live Demo
-Check out the live application here: [calculator.dgmastudios.com](https://calculator.dgmastudios.com)
+**🔗 Live demo:** [calculator.dgmastudios.com](https://calculator.dgmastudios.com)
+
+## 📸 Screenshots
+
+| Desktop | Mobile |
+|---------|--------|
+| ![Calculator on desktop](docs/screenshots/desktop.png) | ![Calculator on mobile](docs/screenshots/mobile.png) |
 
 ## 🛠️ Tech Stack
-* **Structure:** Semantic HTML5
-* **Styling:** Modern CSS3 (Flexbox, Grid, Custom Variables, Hover Transitions)
-* **Logic:** Native Vanilla JavaScript (ES6+)
 
-## ⚙️ Core Engineering Features
-* **State Management:** Accurately tracks calculations, operand variables, operators, and decimal parsing states.
-* **DOM Manipulation:** Employs optimized event listeners to dynamically capture button inputs and update the interface display in real-time.
-* **Edge-Case Protection:** Safe handling of multi-decimal clicks, consecutive operator presses, and clean tracking clears (`CLEAR`).
-* **Fluid Responsiveness:** Engineered utilizing relative styling configurations to scale seamlessly across all modern smartphone and desktop viewports.
+- **Structure:** Semantic HTML5
+- **Styling:** CSS3 (Flexbox, Grid, Custom Properties, Hover Transitions)
+- **Logic:** Vanilla JavaScript (ES6+)
+- **Hosting:** Vercel
+
+## ⚙️ Features
+
+- **Calculation state:** tracks the current operand, the previous operand
+  and the selected operator, so operations can be chained.
+- **Edge-case handling:** blocks multiple decimal points in one number and
+  replaces the operator when you press two in a row, instead of breaking.
+- **Clear:** resets the full calculator state in one click.
+- **Event-driven UI:** button clicks update the display instantly.
+- **Responsive layout:** scales from desktop down to phone screens.
+
+## 🚀 Run it locally
+
+No build step needed:
+
+```bash
+git clone https://github.com/GiwrgosMpaos/calculator.git
+cd calculator
+```
+
+Then open `index.html` in your browser.
+
+## 💡 What I Learned
+
+- **State lives in variables, not the display.** Keeping the operands and
+  operator in JavaScript variables, rather than reading values back from
+  the screen, made the logic predictable.
+- **Users press buttons in the "wrong" order.** Double decimals and repeated
+  operators were the first bugs I hit, and handling them taught me to think
+  about every possible input sequence.
+- **CSS Grid fits button layouts.** A calculator keypad is a natural grid,
+  and building it with Grid made the responsive version almost free.
